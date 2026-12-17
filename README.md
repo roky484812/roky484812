@@ -24,16 +24,19 @@ Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I desig
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://digitcare.work/">digitCare ERP</a></h4>
-      <p>Smart manufacturing and inventory ERP covering production flow, HR, payroll, CRM and financial accounting, with a built-in AI assistant.</p>
+      <p>Smart manufacturing and inventory ERP covering production flow, HR, payroll, CRM and financial accounting, with a built-in AI assistant. Laravel API and Next.js frontend on PostgreSQL.</p>
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/ERP-0e75b6?style=flat-square" alt="ERP" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://onubikkhon.com/">Onubikkhon</a></h4>
-      <p>Exam prep companion app with quizzes in every subject, exam batches, live model tests and a leaderboard, built around students' exams. Next.js frontend backed by Go microservices.</p>
+      <p>Exam prep companion app with quizzes in every subject, exam batches, live model tests and a leaderboard, built around students' exams. Next.js frontend backed by Go microservices and PostgreSQL.</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Microservices-6e40c9?style=flat-square" alt="Microservices" />
       <img src="https://img.shields.io/badge/EdTech-0e75b6?style=flat-square" alt="EdTech" />
     </td>
