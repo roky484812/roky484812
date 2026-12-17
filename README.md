@@ -11,7 +11,7 @@
 Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I design and ship production-grade SaaS products, from backend architecture to polished user interfaces.
 
 - **Now:** building enterprise platforms with Go microservices, gRPC and Next.js at [@gitsl-kormi](https://github.com/gitsl-kormi)
-- **Background:** Laravel / PHP for e-commerce, admin systems and reusable packages
+- **Core expertise:** Laravel / PHP, with years of building e-commerce platforms, admin systems and reusable packages
 - **Across the stack:** APIs, databases, event streaming, containers and observability
 - **Exploring:** Rust, with [markshot](https://github.com/roky484812/markshot)
 - **Open to:** collaboration on SaaS, developer tooling and open source
