@@ -11,7 +11,7 @@
 Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I design and ship production-grade SaaS products, from backend architecture to polished user interfaces.
 
 - **Now:** building enterprise platforms with Go microservices, gRPC and Next.js at [@gitsl-kormi](https://github.com/gitsl-kormi)
-- **Core expertise:** Laravel / PHP, with years of building ERP, EdTech and e-commerce platforms, admin systems and reusable packages
+- **Core expertise:** Laravel / PHP, with years of building ERP and e-commerce platforms, admin systems and reusable packages
 - **Across the stack:** APIs, databases, event streaming, containers and observability
 - **Exploring:** Rust, with [markshot](https://github.com/roky484812/markshot)
 - **Open to:** collaboration on SaaS, developer tooling and open source
@@ -22,21 +22,14 @@ Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I desig
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://digitcare.work/">digitCare ERP</a></h4>
       <p>Smart manufacturing and inventory ERP covering production flow, HR, payroll, CRM and financial accounting, with a built-in AI assistant.</p>
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
       <img src="https://img.shields.io/badge/ERP-0e75b6?style=flat-square" alt="ERP" />
     </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://parenteyes.app/">ParentEyes</a></h4>
-      <p>Smart school portal and parent app for institutions in Bangladesh: RFID / face attendance alerts, fee tracking, homework, exam results and biometric device integration.</p>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/EdTech-0e75b6?style=flat-square" alt="EdTech" />
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://onubikkhon.com/">Onubikkhon</a></h4>
       <p>Exam prep companion app with quizzes in every subject, exam batches, live model tests and a leaderboard, built around students' exams. Next.js frontend backed by Go microservices.</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
