@@ -13,7 +13,7 @@ Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I desig
 - **Now:** building enterprise platforms with Go microservices, gRPC and Next.js at [@gitsl-kormi](https://github.com/gitsl-kormi)
 - **Core expertise:** Laravel / PHP, with years of building ERP and e-commerce platforms, admin systems and reusable packages
 - **Across the stack:** APIs, databases, event streaming, containers and observability
-- **Exploring:** Rust, with [markshot](https://github.com/roky484812/markshot)
+- **Open source:** author of [MarkShot](https://github.com/roky484812/markshot), a Linux screenshot and annotation app in Rust
 - **Open to:** collaboration on SaaS, developer tooling and open source
 
 ---
@@ -39,6 +39,17 @@ Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I desig
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Microservices-6e40c9?style=flat-square" alt="Microservices" />
       <img src="https://img.shields.io/badge/EdTech-0e75b6?style=flat-square" alt="EdTech" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/roky484812/markshot">MarkShot</a> · Open Source</h4>
+      <p>A fast screenshot and annotation app for Debian-based Linux. Capture a region, screen or window, mark it up with arrows, text, numbered steps and pixelate, extract text with OCR, pin captures on screen and script everything from the command line. Ships as <code>.deb</code> packages for amd64 and arm64.</p>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/GTK4-4A86CF?style=flat-square&logo=gtk&logoColor=white" alt="GTK4" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square" alt="MIT License" />
+      <a href="https://github.com/roky484812/markshot"><img src="https://img.shields.io/github/stars/roky484812/markshot?style=flat-square&logo=github&label=Stars" alt="Stars" /></a>
     </td>
   </tr>
 </table>
