@@ -1,32 +1,20 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hasanuzzaman%20Roky&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Co-founder%20%40%20Solidy.io%20%E2%80%A2%20Software%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/roky484812">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+scalable+SaaS+platforms;Go+microservices+%E2%80%A2+Next.js+%E2%80%A2+Laravel;Cloud-native+with+Docker+%26+Kubernetes;Exploring+Rust+and+AI+tooling" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=roky484812&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/roky484812?label=Followers&style=flat&color=0e75b6" alt="followers" />
-  <img src="https://img.shields.io/badge/Location-Bangladesh-006a4e?style=flat" alt="location" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=130&section=header&text=Hasanuzzaman%20Roky&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Co-founder%20%40%20Solidy.io%20%C2%B7%20Software%20Developer&descSize=16&descAlignY=72&animation=fadeIn" alt="Hasanuzzaman Roky" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&height=36&lines=Building+scalable+SaaS+platforms;Go+microservices+%C2%B7+Next.js+%C2%B7+Laravel;Cloud-native+with+Docker+%26+Kubernetes;Exploring+Rust+and+AI+tooling" alt="Building scalable SaaS platforms" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-I'm a **software developer and co-founder of [Solidy.io](https://solidy.io)**, focused on designing and shipping
-production-grade SaaS products — from backend architecture to polished user interfaces.
+Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I design and ship production-grade SaaS products, from backend architecture to polished user interfaces.
 
-- 🏗️ Currently building **enterprise platforms** with Go microservices, gRPC and Next.js at [@gitsl-kormi](https://github.com/gitsl-kormi)
-- 🧩 Experienced in **Laravel / PHP** ecosystems — e-commerce, admin systems and reusable packages
-- ☁️ Comfortable across the stack: APIs, databases, event streaming, containers and observability
-- 🦀 Currently exploring **Rust** — see [markshot](https://github.com/roky484812/markshot)
-- 🤝 Open to collaboration on SaaS, developer tooling and open-source projects
+- **Now:** building enterprise platforms with Go microservices, gRPC and Next.js at [@gitsl-kormi](https://github.com/gitsl-kormi)
+- **Background:** Laravel / PHP for e-commerce, admin systems and reusable packages
+- **Across the stack:** APIs, databases, event streaming, containers and observability
+- **Exploring:** Rust, with [markshot](https://github.com/roky484812/markshot)
+- **Open to:** collaboration on SaaS, developer tooling and open source
 
 ---
 
