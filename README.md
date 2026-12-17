@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/header.svg" alt="Hasanuzzaman Roky — Co-founder @ Solidy.io · Software Developer" />
+  <img width="100%" src="./assets/header-laravel.svg" alt="Hasanuzzaman Roky — Co-founder @ Solidy.io · Software Developer" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&height=36&lines=Building+scalable+SaaS+platforms;Go+microservices+%C2%B7+Next.js+%C2%B7+Laravel;Cloud-native+with+Docker+%26+Kubernetes;Exploring+Rust+and+AI+tooling" alt="Building scalable SaaS platforms" />
 </p>
