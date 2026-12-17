@@ -85,10 +85,6 @@ Software developer and co-founder of **[Solidy.io](https://solidy.io)**. I desig
   <img src="https://streak-stats.demolab.com?user=roky484812&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=roky484812&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
 ---
 
 ### 🐍 Contribution Snake
